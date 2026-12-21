@@ -17,6 +17,7 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 `research project` A crawler that looks at each link and decides whether it deserves a visit. Its reference run spent 20 minutes reading about Type 2 Diabetes, found 50,828 links and visited 539. No diagnosis.
 
 - A cheap embedding filter screens every page, and the LLM only gets the ones the filter can't decide on, because LLM calls cost money
+- Enterprise-grade OpenRouter key rotation with a cooldown on every key, all of it protecting a budget of exactly $0. The evaluated run used a free model
 - 13 pipelines share one async event bus and mostly get along
 - A live React/D3 graph lets you watch it crawl, which is more fun than it should be
 - It got about 40x faster when I let it fetch more than one page at a time
@@ -40,7 +41,7 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 
 ### Wasel
 
-`team of 5` Reads a customer's chat in Darija, Arabizi or French and predicts whether they will refuse the parcel when the courier shows up. Passes a 476-case evaluation gate.
+`team of 5, in spirit` Reads a customer's chat in Darija, Arabizi or French and predicts whether they will refuse the parcel when the courier shows up. Passes a 476-case evaluation gate. Five of us built it. You know how group projects go.
 
 - An LLM reads the chat and XGBoost does the scoring
 - Any reason it gives has to be quoted from the actual chat, so it can't invent a customer's bad attitude
@@ -70,6 +71,7 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 `from scratch` A small search engine framework that uses only the Python standard library, tested on the CISI collection.
 
 - Boolean and TF-IDF retrieval. No BM25 yet, and the "yet" has been there since July
+- Boolean queries go through a hand-written tokenizer, AST builder and RPN evaluator with operator precedence, a full compiler pipeline for a language whose entire vocabulary is AND, OR and NOT. I never took a compilers course, so all of it runs on "mm, yep, this feels right"
 - I wrote the significance test myself, since the standard library doesn't ship one
 - It refuses to compare two runs that differ in more than one setting, which makes it the most rigorous researcher on the team
 
