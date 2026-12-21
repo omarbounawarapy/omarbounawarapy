@@ -76,24 +76,26 @@ I build backend services and data pipelines in Python. Then I run them on real d
 
 ## Code I snuck into other people's repos
 
+The maintainers read it and merged it anyway.
+
 <!-- One <a> per merged PR, 6 per row. Make the badge with scripts/make_badge.sh <slug> "<Name>" <logo> [square or circle:#hex], copy a line, and replace one locked slot with it. Add a locked line to start a new row. -->
 <p align="left">
   <a href="https://github.com/scrapy/scrapyd/pull/579"><img src="assets/contributed-to/hall-scrapy.png" width="84" alt="Scrapy, merged" title="Scrapy (scrapyd)" /></a>
   <a href="https://github.com/unclecode/crawl4ai/pull/2327"><img src="assets/contributed-to/hall-crawl4ai.png" width="84" alt="Crawl4AI, merged" title="Crawl4AI" /></a>
   <a href="https://github.com/terrier-org/terrier-core/pull/271"><img src="assets/contributed-to/hall-terrier.png" width="84" alt="Terrier, merged" title="Terrier" /></a>
   <a href="https://github.com/apache/stormcrawler/pull/2244"><img src="assets/contributed-to/hall-stormcrawler.png" width="84" alt="StormCrawler, merged" title="Apache StormCrawler" /></a>
-  <img src="assets/contributed-to/hall-empty.png" width="84" alt="" title="To unlock" />
-  <img src="assets/contributed-to/hall-empty.png" width="84" alt="" title="To unlock" />
+  <img src="assets/contributed-to/hall-empty.png" width="84" alt="" title="Waiting for a maintainer to say yes" />
+  <img src="assets/contributed-to/hall-empty.png" width="84" alt="" title="Waiting for a maintainer to say yes" />
 </p>
 
-- [scrapy/scrapyd#579](https://github.com/scrapy/scrapyd/pull/579): docs for running scrapyd as a Linux service
-- [unclecode/crawl4ai#2327](https://github.com/unclecode/crawl4ai/pull/2327): fix for proxy passwords with special characters
-- [terrier-org/terrier-core#271](https://github.com/terrier-org/terrier-core/pull/271): restored the TREC indexing docs after the wiki went offline
-- [apache/stormcrawler#2244](https://github.com/apache/stormcrawler/pull/2244): punycoded the host in politeness, partition and robots.txt keys
+- [scrapy/scrapyd#579](https://github.com/scrapy/scrapyd/pull/579): wrote the docs for running scrapyd as a Linux service, so the next person doesn't have to guess their way through systemd
+- [unclecode/crawl4ai#2327](https://github.com/unclecode/crawl4ai/pull/2327): fixed proxy passwords with special characters, for everyone whose password is stronger than `password123`
+- [terrier-org/terrier-core#271](https://github.com/terrier-org/terrier-core/pull/271): brought back the TREC indexing docs after the wiki went offline and took them with it
+- [apache/stormcrawler#2244](https://github.com/apache/stormcrawler/pull/2244): punycoded the host in the politeness, partition and robots.txt keys, so `bücher.de` and its punycode twin count as one website
 
 ---
 
-## Stack
+## Tools I blame when things break
 
 **Every day**
 
@@ -139,6 +141,6 @@ I build backend services and data pipelines in Python. Then I run them on real d
 
 ---
 
-<img src="https://flagcdn.com/w80/tn.png" width="22" align="top" alt="" /> Arabic &nbsp;·&nbsp; <img src="https://flagcdn.com/w80/fr.png" width="22" align="top" alt="" /> French &nbsp;·&nbsp; <img src="https://flagcdn.com/w80/gb.png" width="22" align="top" alt="" /> English
+Speaks <img src="https://flagcdn.com/w80/tn.png" width="22" align="top" alt="" /> Arabic, <img src="https://flagcdn.com/w80/fr.png" width="22" align="top" alt="" /> French, <img src="https://flagcdn.com/w80/gb.png" width="22" align="top" alt="" /> English and Python. Dreams in Python, unfortunately.
 
-Computer engineering graduate from ISI, Université de Tunis El Manar. They gave me the diploma, so it's official.
+Computer engineering graduate from ISI, Université de Tunis El Manar. They gave me the diploma, so it's official. Currently looking for a job where someone else has to read the stack traces too.
