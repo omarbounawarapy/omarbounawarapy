@@ -4,7 +4,7 @@
 
 **python developer &nbsp;·&nbsp; part-time detective investigating why it worked yesterday**
 
-I write crawlers, data pipelines and PDF parsers, then feed them real data and let it humble me. I write them in Zed on Fedora, after years of Arch that I still bring up first.
+Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If you didn't recognise him, congratulations on your social life. I also write data pipelines and PDF parsers, then feed them real data and let it humble me.
 
 [GitHub](https://github.com/omarbounawarapy) · [LinkedIn](https://www.linkedin.com/in/omar-bounawara-py) · [Email](mailto:omar.bounawara.py@gmail.com)
 
