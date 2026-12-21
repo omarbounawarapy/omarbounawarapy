@@ -2,24 +2,24 @@
 
 # Omar Bounawara
 
-**BACKEND & DATA ENGINEERING &nbsp;·&nbsp; PYTHON &nbsp;·&nbsp; SYSTEMS**
+**writes python &nbsp;·&nbsp; feeds it real data &nbsp;·&nbsp; watches what breaks**
 
-I build backend services and data pipelines in Python, and I like checking them against real data.
+I make backend things and data pipelines, then throw the messiest data I can find at them to see who cries first. Usually it's me.
 
 [GitHub](https://github.com/omarbounawarapy) · [LinkedIn](https://www.linkedin.com/in/omar-bounawara-py) · [Email](mailto:omar.bounawara.py@gmail.com)
 
 </div>
 
-## Things I've built
+## Stuff I made instead of sleeping
 
 ### CrawlViz
 
-`research project` A crawler that picks which links are worth following. On one run it explored 539 of 50,828 links.
+`research project` A crawler with trust issues. It decides which links are worth clicking, and on one run it ignored 50,289 of 50,828 of them. Very picky.
 
-- Cheap embedding filter first, LLM only for unclear pages
-- 13 pipelines talking over one async event bus
-- Live React/D3 graph of the crawl
-- About 40x faster after switching to concurrent fetching
+- Cheap embedding filter first, the expensive LLM only gets called when things are confusing
+- 13 pipelines yelling at each other over one async event bus
+- A live React/D3 graph so you can watch it wander around the internet
+- About 40x faster once I stopped making it fetch pages one at a time like a polite grandma
 
 [Repo](https://github.com/omarbounawarapy/CrawlViz)
 
@@ -27,11 +27,11 @@ I build backend services and data pipelines in Python, and I like checking them 
 
 ### GAAPWise
 
-`client` A pipeline that sorts and scores French legal announcements (BODACC). It ran through a month of real data, 318,962 records, with zero errors.
+`client` Reads French legal announcements (BODACC) so nobody else has to. It chewed through a month of real data, 318,962 records, and threw zero errors, which I am still a bit suspicious of.
 
-- Rule-based scoring, no ML in the decisions
-- 17x faster by batching database commits
-- Same input always gives the same decisions
+- Plain rules do the scoring, no ML deciding anyone's fate
+- 17x faster after I stopped committing to the database after every single row
+- Same input, same answer, every time. Boring on purpose
 
 [Demo video](https://drive.google.com/file/d/1pDHOMM-HOdADbsOL1z3_fMRcbcmwycKZ/view)
 
@@ -39,12 +39,12 @@ I build backend services and data pipelines in Python, and I like checking them 
 
 ### Wasel
 
-`team of 5` Predicts whether a cash-on-delivery customer will refuse the parcel, from a chat in Darija, Arabizi or French. It passes a 476-case evaluation gate.
+`team of 5` Guesses whether a cash-on-delivery customer is about to ghost the delivery guy, just from their chat in Darija, Arabizi or French. Passes a 476-case evaluation gate.
 
-- LLM reads the chat, XGBoost picks the score
-- Every quoted reason checked against the chat
-- Keeps answering when an LLM provider goes down
-- Prototype on synthetic data
+- The LLM reads the chat, XGBoost does the math, everyone stays in their lane
+- Every reason it quotes is checked against the actual chat, no making stuff up
+- Keeps working when an LLM provider decides to take a nap
+- Prototype on synthetic data, no real customers were judged
 
 [Live demo](https://wasel.runs-on.dev)
 
@@ -52,11 +52,11 @@ I build backend services and data pipelines in Python, and I like checking them 
 
 ### Invoice Intake
 
-`solo` Turns messy invoice PDFs into clean JSON, CSV or Excel records, backed by 209 regression tests.
+`solo` Takes cursed invoice PDFs and turns them into clean JSON, CSV or Excel. Guarded by 209 regression tests, one for every invoice that hurt me.
 
-- Handles table and paragraph layouts
-- Reads mixed regional number formats
-- No OCR or LLM, fully deterministic
+- Works whether the invoice is a nice table or a wall of text
+- Knows that 1.234,56 and 1,234.56 are the same number, unlike some people
+- No OCR, no LLM, no vibes. Fully deterministic
 
 [Repo](https://github.com/omarbounawarapy/invoice_intake_automation_tool)
 
@@ -64,17 +64,17 @@ I build backend services and data pipelines in Python, and I like checking them 
 
 ### IR Lab
 
-`from scratch` A small search engine framework using only the standard library, tested on the CISI collection.
+`from scratch` A tiny search engine built with only the standard library, because pip install felt like cheating. Tested on the CISI collection.
 
 - Boolean and TF-IDF retrieval
-- Significance test written from scratch
-- Refuses to compare runs that differ in more than one setting
+- Wrote the significance test by hand, yes really
+- Flat out refuses to compare two runs that changed more than one setting. It has standards
 
 [Repo](https://github.com/omarbounawarapy/IR-lab)
 
 ---
 
-## Open source
+## Code I snuck into other people's repos
 
 <!-- One <a> per merged PR, 6 per row. Make the badge with scripts/make_badge.sh <slug> "<Name>" <logo> [square or circle:#hex], copy a line, and replace one locked slot with it. Add a locked line to start a new row. -->
 <p align="left">
@@ -95,7 +95,7 @@ I build backend services and data pipelines in Python, and I like checking them 
 
 ## Stack
 
-**Daily**
+**Daily drivers**
 
 <p>
   <img src="https://skillicons.dev/icons?i=python" height="36" alt="" title="Python" />
@@ -110,7 +110,7 @@ I build backend services and data pipelines in Python, and I like checking them 
   Python · FastAPI · SQLite · SQL · Git · Linux · GitHub Actions · pytest
 </p>
 
-**In some projects**
+**When the project asks nicely**
 
 <p>
   <img src="https://skillicons.dev/icons?i=react" height="36" alt="" title="React" />
@@ -125,7 +125,7 @@ I build backend services and data pipelines in Python, and I like checking them 
   React · Docker · aiohttp · Pandas · PySpark · Pydantic · scikit-learn · OpenRouter
 </p>
 
-**Still learning**
+**Currently fighting with**
 
 <p>
   <img src="https://skillicons.dev/icons?i=js" height="36" alt="" title="JavaScript" />
@@ -141,4 +141,4 @@ I build backend services and data pipelines in Python, and I like checking them 
 
 <img src="https://flagcdn.com/w80/tn.png" width="22" align="top" alt="" /> Arabic &nbsp;·&nbsp; <img src="https://flagcdn.com/w80/fr.png" width="22" align="top" alt="" /> French &nbsp;·&nbsp; <img src="https://flagcdn.com/w80/gb.png" width="22" align="top" alt="" /> English
 
-Computer engineering graduate from ISI, Université de Tunis El Manar.
+Computer engineering graduate from ISI, Université de Tunis El Manar. Survived it, mostly.
