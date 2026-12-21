@@ -2,7 +2,7 @@
 
 # Omar Bounawara
 
-**python developer &nbsp;·&nbsp; part-time detective investigating why it worked yesterday**
+**python developer for 8 years, or any other language I decide to use that week**
 
 Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If you didn't recognise him, congratulations on your social life. I also write data pipelines and PDF parsers, then feed them real data and let it humble me.
 
