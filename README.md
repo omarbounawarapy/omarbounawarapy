@@ -4,7 +4,7 @@
 
 **python developer for 8 years, or any other language I decide to use that week**
 
-Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If you didn't recognise him, congratulations on your social life. I also write data pipelines and PDF parsers, then feed them real data and let it humble me.
+Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If you didn't recognise him, congratulations on your social life.
 
 [GitHub](https://github.com/omarbounawarapy) · [LinkedIn](https://www.linkedin.com/in/omar-bounawara-py) · [Email](mailto:omar.bounawara.py@gmail.com)
 
@@ -18,6 +18,7 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 
 - A cheap embedding filter screens every page, and the LLM only gets the ones the filter can't decide on, because LLM calls cost money
 - Enterprise-grade OpenRouter key rotation with a cooldown on every key, all of it protecting a budget of exactly $0. The evaluated run used a free model
+- It reads robots.txt, honours crawl delays, backs off on 429s and adds random jitter so it never knocks twice at once. Impeccable manners, none of which I have ever used
 - 13 pipelines share one async event bus and mostly get along
 - A live React/D3 graph lets you watch it crawl, which is more fun than it should be
 - It got about 40x faster when I let it fetch more than one page at a time
