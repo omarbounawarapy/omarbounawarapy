@@ -2,36 +2,36 @@
 
 # Omar Bounawara
 
-**writes python &nbsp;·&nbsp; feeds it real data &nbsp;·&nbsp; watches what breaks**
+**professional reader of stack traces**
 
-I make backend things and data pipelines, then throw the messiest data I can find at them to see who cries first. Usually it's me.
+I build backend services and data pipelines in Python. Then I run them on real data and find out what I actually built.
 
 [GitHub](https://github.com/omarbounawarapy) · [LinkedIn](https://www.linkedin.com/in/omar-bounawara-py) · [Email](mailto:omar.bounawara.py@gmail.com)
 
 </div>
 
-## Stuff I made instead of sleeping
+## Works on my machine
 
 ### CrawlViz
 
-`research project` A crawler with trust issues. It decides which links are worth clicking, and on one run it ignored 50,289 of 50,828 of them. Very picky.
+`research project` A crawler that looks at each link and decides whether it deserves a visit. In one run it found 50,828 links and visited 539. The most judgmental thing I have written.
 
-- Cheap embedding filter first, the expensive LLM only gets called when things are confusing
-- 13 pipelines yelling at each other over one async event bus
-- A live React/D3 graph so you can watch it wander around the internet
-- About 40x faster once I stopped making it fetch pages one at a time like a polite grandma
+- A cheap embedding filter screens every page, and the LLM only gets the ones the filter can't decide on, because LLM calls cost money
+- 13 pipelines share one async event bus and mostly get along
+- A live React/D3 graph lets you watch it crawl, which is more fun than it should be
+- It got about 40x faster when I let it fetch more than one page at a time. In hindsight, obvious
 
 [Repo](https://github.com/omarbounawarapy/CrawlViz)
 
 <br>
 
-### GAAPWise
+### French Legal Announcements
 
-`client` Reads French legal announcements (BODACC) so nobody else has to. It chewed through a month of real data, 318,962 records, and threw zero errors, which I am still a bit suspicious of.
+`client` France publishes every company sale, bankruptcy and liquidation in an official bulletin called BODACC. Somebody has to read it, so I wrote a pipeline that sorts and scores all of it. It went through a month of real data, 318,962 records, with zero errors. I checked the logs three times.
 
-- Plain rules do the scoring, no ML deciding anyone's fate
-- 17x faster after I stopped committing to the database after every single row
-- Same input, same answer, every time. Boring on purpose
+- Scoring is plain if/else rules, so no model gets to decide which company is in trouble
+- 17x faster once it stopped committing to the database after every single row
+- Run it twice on the same input and you get the same answer, which is more than most LLMs can promise
 
 [Demo video](https://drive.google.com/file/d/1pDHOMM-HOdADbsOL1z3_fMRcbcmwycKZ/view)
 
@@ -39,12 +39,12 @@ I make backend things and data pipelines, then throw the messiest data I can fin
 
 ### Wasel
 
-`team of 5` Guesses whether a cash-on-delivery customer is about to ghost the delivery guy, just from their chat in Darija, Arabizi or French. Passes a 476-case evaluation gate.
+`team of 5` Reads a customer's chat in Darija, Arabizi or French and predicts whether they will refuse the parcel when the courier shows up. Passes a 476-case evaluation gate.
 
-- The LLM reads the chat, XGBoost does the math, everyone stays in their lane
-- Every reason it quotes is checked against the actual chat, no making stuff up
-- Keeps working when an LLM provider decides to take a nap
-- Prototype on synthetic data, no real customers were judged
+- An LLM reads the chat and XGBoost does the scoring
+- Any reason it gives has to be quoted from the actual chat, so it can't invent a customer's bad attitude
+- It keeps answering when an LLM provider goes down, which happens more often than their status pages suggest
+- Built on synthetic data, so no real customer has been accused of anything
 
 [Live demo](https://wasel.runs-on.dev)
 
@@ -52,11 +52,11 @@ I make backend things and data pipelines, then throw the messiest data I can fin
 
 ### Invoice Intake
 
-`solo` Takes cursed invoice PDFs and turns them into clean JSON, CSV or Excel. Guarded by 209 regression tests, one for every invoice that hurt me.
+`solo` Turns invoice PDFs into JSON, CSV or Excel. No two companies agree on what an invoice looks like, hence the 209 regression tests.
 
-- Works whether the invoice is a nice table or a wall of text
-- Knows that 1.234,56 and 1,234.56 are the same number, unlike some people
-- No OCR, no LLM, no vibes. Fully deterministic
+- Reads invoices laid out as tables and invoices written as paragraphs
+- Knows that 1.234,56 and 1,234.56 are the same number
+- No OCR and no LLM, so the same PDF always gives the same output
 
 [Repo](https://github.com/omarbounawarapy/invoice_intake_automation_tool)
 
@@ -64,11 +64,11 @@ I make backend things and data pipelines, then throw the messiest data I can fin
 
 ### IR Lab
 
-`from scratch` A tiny search engine built with only the standard library, because pip install felt like cheating. Tested on the CISI collection.
+`from scratch` A small search engine framework that uses only the Python standard library, tested on the CISI collection.
 
 - Boolean and TF-IDF retrieval
-- Wrote the significance test by hand, yes really
-- Flat out refuses to compare two runs that changed more than one setting. It has standards
+- I wrote the significance test myself, since the standard library doesn't ship one
+- It refuses to compare two runs that differ in more than one setting, which makes it the most rigorous researcher on the team
 
 [Repo](https://github.com/omarbounawarapy/IR-lab)
 
@@ -95,7 +95,7 @@ I make backend things and data pipelines, then throw the messiest data I can fin
 
 ## Stack
 
-**Daily drivers**
+**Every day**
 
 <p>
   <img src="https://skillicons.dev/icons?i=python" height="36" alt="" title="Python" />
@@ -110,7 +110,7 @@ I make backend things and data pipelines, then throw the messiest data I can fin
   Python · FastAPI · SQLite · SQL · Git · Linux · GitHub Actions · pytest
 </p>
 
-**When the project asks nicely**
+**When a project insists**
 
 <p>
   <img src="https://skillicons.dev/icons?i=react" height="36" alt="" title="React" />
@@ -125,7 +125,7 @@ I make backend things and data pipelines, then throw the messiest data I can fin
   React · Docker · aiohttp · Pandas · PySpark · Pydantic · scikit-learn · OpenRouter
 </p>
 
-**Currently fighting with**
+**Currently losing to**
 
 <p>
   <img src="https://skillicons.dev/icons?i=js" height="36" alt="" title="JavaScript" />
@@ -141,4 +141,4 @@ I make backend things and data pipelines, then throw the messiest data I can fin
 
 <img src="https://flagcdn.com/w80/tn.png" width="22" align="top" alt="" /> Arabic &nbsp;·&nbsp; <img src="https://flagcdn.com/w80/fr.png" width="22" align="top" alt="" /> French &nbsp;·&nbsp; <img src="https://flagcdn.com/w80/gb.png" width="22" align="top" alt="" /> English
 
-Computer engineering graduate from ISI, Université de Tunis El Manar. Survived it, mostly.
+Computer engineering graduate from ISI, Université de Tunis El Manar. They gave me the diploma, so it's official.
