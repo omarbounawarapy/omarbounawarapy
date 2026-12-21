@@ -2,9 +2,9 @@
 
 # Omar Bounawara
 
-**professional reader of stack traces**
+**python developer &nbsp;·&nbsp; part-time detective investigating why it worked yesterday**
 
-I build backend services and data pipelines in Python. Then I run them on real data and find out what I actually built.
+I write crawlers, data pipelines and PDF parsers, then feed them real data and let it humble me. I write them in Zed on Fedora, after years of Arch that I still bring up first.
 
 [GitHub](https://github.com/omarbounawarapy) · [LinkedIn](https://www.linkedin.com/in/omar-bounawara-py) · [Email](mailto:omar.bounawara.py@gmail.com)
 
@@ -14,12 +14,13 @@ I build backend services and data pipelines in Python. Then I run them on real d
 
 ### CrawlViz
 
-`research project` A crawler that looks at each link and decides whether it deserves a visit. In one run it found 50,828 links and visited 539. The most judgmental thing I have written.
+`research project` A crawler that looks at each link and decides whether it deserves a visit. Its reference run spent 20 minutes reading about Type 2 Diabetes, found 50,828 links and visited 539. No diagnosis.
 
 - A cheap embedding filter screens every page, and the LLM only gets the ones the filter can't decide on, because LLM calls cost money
 - 13 pipelines share one async event bus and mostly get along
 - A live React/D3 graph lets you watch it crawl, which is more fun than it should be
-- It got about 40x faster when I let it fetch more than one page at a time. In hindsight, obvious
+- It got about 40x faster when I let it fetch more than one page at a time
+- I defended it as my final-year project, then made about 700 more commits. Nobody asked
 
 [Repo](https://github.com/omarbounawarapy/CrawlViz)
 
@@ -30,7 +31,7 @@ I build backend services and data pipelines in Python. Then I run them on real d
 `client` France publishes every company sale, bankruptcy and liquidation in an official bulletin called BODACC. Somebody has to read it, so I wrote a pipeline that sorts and scores all of it. It went through a month of real data, 318,962 records, with zero errors. I checked the logs three times.
 
 - Scoring is plain if/else rules, so no model gets to decide which company is in trouble
-- 17x faster once it stopped committing to the database after every single row
+- 17x faster once it stopped committing to the database after every single row. Everyone knew this but me
 - Run it twice on the same input and you get the same answer, which is more than most LLMs can promise
 
 [Demo video](https://drive.google.com/file/d/1pDHOMM-HOdADbsOL1z3_fMRcbcmwycKZ/view)
@@ -43,7 +44,9 @@ I build backend services and data pipelines in Python. Then I run them on real d
 
 - An LLM reads the chat and XGBoost does the scoring
 - Any reason it gives has to be quoted from the actual chat, so it can't invent a customer's bad attitude
-- It keeps answering when an LLM provider goes down, which happens more often than their status pages suggest
+- When every LLM provider is down, it falls back to plain if-statements, which have never had an outage
+- The safety classifier never sees the customer's message, so nobody can sweet-talk it
+- It has a detector for AI agents that mark unfinished work as done. I relate to the agents
 - Built on synthetic data, so no real customer has been accused of anything
 
 [Live demo](https://wasel.runs-on.dev)
@@ -56,7 +59,7 @@ I build backend services and data pipelines in Python. Then I run them on real d
 
 - Reads invoices laid out as tables and invoices written as paragraphs
 - Knows that 1.234,56 and 1,234.56 are the same number
-- No OCR and no LLM, so the same PDF always gives the same output
+- No OCR, LLM, database or UI, so the same PDF always gives the same output. It does have strong opinions about decimal commas
 
 [Repo](https://github.com/omarbounawarapy/invoice_intake_automation_tool)
 
@@ -66,7 +69,7 @@ I build backend services and data pipelines in Python. Then I run them on real d
 
 `from scratch` A small search engine framework that uses only the Python standard library, tested on the CISI collection.
 
-- Boolean and TF-IDF retrieval
+- Boolean and TF-IDF retrieval. No BM25 yet, and the "yet" has been there since July
 - I wrote the significance test myself, since the standard library doesn't ship one
 - It refuses to compare two runs that differ in more than one setting, which makes it the most rigorous researcher on the team
 
@@ -90,7 +93,7 @@ The maintainers read it and merged it anyway.
 
 - [scrapy/scrapyd#579](https://github.com/scrapy/scrapyd/pull/579): wrote the docs for running scrapyd as a Linux service, so the next person doesn't have to guess their way through systemd
 - [unclecode/crawl4ai#2327](https://github.com/unclecode/crawl4ai/pull/2327): fixed proxy passwords with special characters, for everyone whose password is stronger than `password123`
-- [terrier-org/terrier-core#271](https://github.com/terrier-org/terrier-core/pull/271): brought back the TREC indexing docs after the wiki went offline and took them with it
+- [terrier-org/terrier-core#271](https://github.com/terrier-org/terrier-core/pull/271): dug the indexing settings for ten TREC collections out of the Internet Archive after the wiki went offline. Archaeology, with `.properties` files
 - [apache/stormcrawler#2244](https://github.com/apache/stormcrawler/pull/2244): punycoded the host in the politeness, partition and robots.txt keys, so `bücher.de` and its punycode twin count as one website
 
 ---
