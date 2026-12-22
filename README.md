@@ -10,6 +10,17 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 
 </div>
 
+## Why I'm not at your favourite company
+
+I was interviewing at Amazon, as a quant, and at defence companies. I stopped, for the good of all three industries.
+
+- **Amazon:** because every answer has to be a story about a time I showed leadership. I'm a backend developer. The last thing I led was a process, and I killed it. The role was in Sydney, and their last email told me to keep track of my application "if" I had completed it, so neither of us is sure. I've been keeping track since August. It hasn't moved
+- **Quant:** because one trading company wanted me to do maths for 20 minutes on webcam, with no calculator and no going back to a previous question, which is also how they lose money. Another one rejected me, so I applied again, and two days later I learned there is an 8-month waiting period. I'm the only asset they've ever refused to buy twice in one week
+- **Defence:** because the job description says "mission-critical" eleven times and never says what the mission is. They went with other candidates and suggested I follow them on LinkedIn, so that's how I'll find out if there's a war
+- **A company in Mexico City:** because they did want a video interview, and my video wouldn't upload. They sent three reminders and a fresh link. Nobody has ever believed in me like that automated email
+
+---
+
 ## Works on my machine
 
 ### CrawlViz
