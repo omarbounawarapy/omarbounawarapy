@@ -1,6 +1,6 @@
 <div align="center">
 
-# Omar Bounawara
+# OmarBounawara.py
 
 **python developer for 8 years, or any other language I decide to use that week**
 
