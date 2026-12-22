@@ -78,6 +78,46 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 
 [Repo](https://github.com/omarbounawarapy/IR-lab)
 
+<br>
+
+### GTA 6 Shorts Factory
+
+`retired` 19,000 lines of Python that made Arabic YouTube Shorts about GTA 6 with nobody at the keyboard. It got over 600k views in a few days. Then I got bored and shut it down.
+
+- One AI agent writes the Short with 24 tools, and a second one looks at the result and sends it back. The full toolbox has 105 tools, for videos under a minute long
+- Viterbi, an algorithm from 1967, picks the shots. It penalises jump cuts, repeated moments and reversed camera pans, so viewers can scroll past something with proper continuity
+- To find the good part of a 35-hour stream, it scores loudness, screaming, gunfire and how fast chat is typing 💀 and هههه, then rewinds 8 seconds because chat is slow
+- Cuts snap to the beat of the music, and the music drops out right before the plot twist. In one of them the plot twist is about a fridge
+- Whisper listens to every narrated render and checks it against the script letter by letter. The voice still can't say "Grand", so the code misspells it on purpose
+- Shot detection, face tracking, object detection, OCR and voice separation all ran on a laptop CPU with 7.5 GB of RAM. I once ran three heavy jobs together and the laptop rebooted, so now they queue
+
+<br>
+
+### Music Library
+
+`personal, clearly` 30,424 songs, 196 playlists and 17,000 lines of Python, so I never have to choose a song. Other people press shuffle.
+
+- A song's score mixes genre, lyric themes, TF-IDF against the plot of the game, mood from a neural network, tempo, energy, and a flag for trap with guitars in it
+- LLM agents annotated the lyrics of about 5,000 songs from a list of 202 tags, and 236,312 lyric embeddings cover the rest. Michael Jackson still gets into the Scarface playlist
+- Each playlist is then ordered by tempo, energy and harmonic key, like a DJ set for an audience of one
+- Songs with no album go through Deezer, MusicBrainz and computer vision on the cover art. If all three fail, the album is named after the song and we move on
+- Duplicates are caught by fingerprinting the whole track, because comparing titles was too easy
+- To get playlists into my phone's music player, a script taps through the app's menus over adb, about 45 seconds per playlist. The phone still has the old playlists
+- On my own answer key, all of this scores 16 out of 31
+
+<br>
+
+### sysdoc
+
+`patient: my laptop` Chrome took 45 seconds to open. A normal person closes some tabs. I audited the whole system, from firmware to browser history, and wrote up 66 numbered findings. The main suspect was the music project above.
+
+- Chrome's history was in 15,483 pieces on a 5400 rpm disk and took 105 seconds to read. A script now checks for this at every login and puts it back together
+- Defragmenting the big programs barely helped, so I rewrote them uncompressed. One went from 809 pieces to 4 and loads about 4x faster
+- The boot image was 160 MB, mostly firmware for graphics cards I don't own. It's 54 MB now
+- The fix script is 485 lines, with a dry run, backups and a quarantine folder. It asked before removing 3 packages, I said yes, and `dnf` took 313, including my PDF reader
+- My AI assistant is banned from using `find`, after one search for a font spent 22 minutes going through the whole disk
+- Boot went from 3 min 21 s to 2 min 12 s. The report's actual recommendation is to buy an SSD
+
 ---
 
 ## Code I snuck into other people's repos
