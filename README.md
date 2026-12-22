@@ -197,6 +197,6 @@ The maintainers read it and merged it anyway.
 
 ---
 
-Speaks <img src="https://flagcdn.com/w80/tn.png" width="22" align="top" alt="" /> Arabic, <img src="https://flagcdn.com/w80/fr.png" width="22" align="top" alt="" /> French, <img src="https://flagcdn.com/w80/gb.png" width="22" align="top" alt="" /> English and Python. Dreams in Python, unfortunately.
+The Tunisian starter pack: <img src="https://flagcdn.com/w80/tn.png" width="22" align="top" alt="" /> Arabic, <img src="https://flagcdn.com/w80/fr.png" width="22" align="top" alt="" /> French and <img src="https://flagcdn.com/w80/gb.png" width="22" align="top" alt="" /> English.
 
-Computer engineering graduate from ISI, Université de Tunis El Manar. They gave me the diploma, so it's official.
+Computer engineering graduate from ISI, Université de Tunis El Manar. I haven't gone to pick up the diploma yet.
