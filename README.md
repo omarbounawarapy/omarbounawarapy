@@ -78,45 +78,64 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 
 [Repo](https://github.com/omarbounawarapy/IR-lab)
 
-<br>
+---
+
+## Projects I wouldn't show you, because you'd ask why
 
 ### GTA 6 Shorts Factory
 
-`retired` 19,000 lines of Python that made Arabic YouTube Shorts about GTA 6 with nobody at the keyboard. It got over 600k views in a few days. Then I got bored and shut it down.
+`retired` Rockstar spent over a decade making GTA 6. I spent 19,000 lines of Python making sure nobody had to watch it for longer than a minute. The factory wrote, narrated, edited and uploaded Arabic Shorts by itself, and got over 600k views in a few days. Then I got bored, which is the one thing I hadn't automated.
 
-- One AI agent writes the Short with 24 tools, and a second one looks at the result and sends it back. The full toolbox has 105 tools, for videos under a minute long
-- Viterbi, an algorithm from 1967, picks the shots. It penalises jump cuts, repeated moments and reversed camera pans, so viewers can scroll past something with proper continuity
-- To find the good part of a 35-hour stream, it scores loudness, screaming, gunfire and how fast chat is typing 💀 and هههه, then rewinds 8 seconds because chat is slow
-- Cuts snap to the beat of the music, and the music drops out right before the plot twist. In one of them the plot twist is about a fridge
-- Whisper listens to every narrated render and checks it against the script letter by letter. The voice still can't say "Grand", so the code misspells it on purpose
-- Shot detection, face tracking, object detection, OCR and voice separation all ran on a laptop CPU with 7.5 GB of RAM. I once ran three heavy jobs together and the laptop rebooted, so now they queue
+- One AI agent writes the Short, and a second one reviews it and sends it back with notes. They have 105 tools between them and still needed a meeting
+- The shots are picked with Viterbi, an algorithm from 1967 built for decoding noisy signals. I use it so a video about Lucia's fridge has proper continuity
+- To find the good part of a 35-hour stream, it measures screaming, gunfire and how fast chat types 💀 and هههه. Then it rewinds 8 seconds, because chat needs time to process its feelings
+- Cuts land on the beat, and the music drops out before the plot twist. See above: fridge
+- The narrator can't pronounce "Grand", in a channel about Grand Theft Auto. The code misspells it on purpose and we don't talk about it
+- Five kinds of computer vision and audio models shared a laptop with 7.5 GB of RAM. I once ran three heavy jobs together and the laptop chose to reboot. They now wait in line, like at any public office
 
 <br>
 
 ### Music Library
 
-`personal, clearly` 30,424 songs, 196 playlists and 17,000 lines of Python, so I never have to choose a song. Other people press shuffle.
+`personal, clearly` Spotify has a shuffle button. I have 30,424 songs, 196 playlists and 17,000 lines of Python, and I still skip the first track.
 
-- A song's score mixes genre, lyric themes, TF-IDF against the plot of the game, mood from a neural network, tempo, energy, and a flag for trap with guitars in it
-- LLM agents annotated the lyrics of about 5,000 songs from a list of 202 tags, and 236,312 lyric embeddings cover the rest. Michael Jackson still gets into the Scarface playlist
-- Each playlist is then ordered by tempo, energy and harmonic key, like a DJ set for an audience of one
-- Songs with no album go through Deezer, MusicBrainz and computer vision on the cover art. If all three fail, the album is named after the song and we move on
-- Duplicates are caught by fingerprinting the whole track, because comparing titles was too easy
-- To get playlists into my phone's music player, a script taps through the app's menus over adb, about 45 seconds per playlist. The phone still has the old playlists
-- On my own answer key, all of this scores 16 out of 31
+- To decide if a song suits Elden Ring, it checks the mood with a neural network, and looks for trap with guitars in it. You know, the way people normally listen to music
+- It also runs TF-IDF between the songs and the plot of the game, because if you are brave enough, everything is information retrieval
+- LLM agents read the lyrics of about 5,000 songs and tagged them from a list of 202 themes. Somewhere in a data centre, a language model has formed an opinion about my deathcore
+- 236,312 lyric embeddings later, Michael Jackson is in the Scarface playlist
+- Every playlist is ordered by tempo, energy and harmonic key, for a dance floor that is me, sitting down
+- Songs with no album get investigated through Deezer, MusicBrainz and computer vision on the cover art. If all three fail, the album is named after the song and the case is closed
+- A script gets playlists onto my phone by tapping through the app's menus, 45 seconds each, like a very patient ghost. The phone still has the old playlists
+- I wrote the answer key myself and it scores 16 out of 31. I'm considering changing my taste, since the code is finished
 
 <br>
 
 ### sysdoc
 
-`patient: my laptop` Chrome took 45 seconds to open. A normal person closes some tabs. I audited the whole system, from firmware to browser history, and wrote up 66 numbered findings. The main suspect was the music project above.
+`patient: my laptop` Chrome took 45 seconds to open. A normal person closes some tabs. I opened an inquiry, from firmware to browser history, and published 66 numbered findings. The main suspect was the music project above, so I was also the main suspect.
 
-- Chrome's history was in 15,483 pieces on a 5400 rpm disk and took 105 seconds to read. A script now checks for this at every login and puts it back together
-- Defragmenting the big programs barely helped, so I rewrote them uncompressed. One went from 809 pieces to 4 and loads about 4x faster
-- The boot image was 160 MB, mostly firmware for graphics cards I don't own. It's 54 MB now
-- The fix script is 485 lines, with a dry run, backups and a quarantine folder. It asked before removing 3 packages, I said yes, and `dnf` took 313, including my PDF reader
-- My AI assistant is banned from using `find`, after one search for a font spent 22 minutes going through the whole disk
-- Boot went from 3 min 21 s to 2 min 12 s. The report's actual recommendation is to buy an SSD
+- Chrome's history was in 15,483 pieces and took 105 seconds to read. A script now checks on it at every login, which is more follow-up care than I've ever had
+- Defragmenting the big programs barely helped, so I rewrote them on disk uncompressed. One of them loads about 4x faster, and I have told everyone
+- The boot image was 160 MB, mostly firmware for graphics cards I can't afford. It's 54 MB now, and I still can't afford them
+- The fix script has a dry run, backups and a quarantine folder. It asked if it could remove 3 packages, I said yes with full confidence, and `dnf` removed 313, including the PDF reader
+- My AI assistant is banned from using `find`. It went looking for a font and was gone for 22 minutes
+- Boot went from 3 min 21 s to 2 min 12 s. At this rate the work pays for itself in a few years, or I could buy the SSD the report recommends
+
+<br>
+
+### Qwen Coder Serve
+
+`a favour that escalated` I had some NVIDIA Brev credits sitting there and my friend wanted to use Claude Code. I could have sent a link to the pricing page. I rented a 48 GB data centre GPU and put a different model inside Claude Code.
+
+- It serves Qwen3-Coder-Next through llama.cpp, which speaks Anthropic's API well enough that Claude Code never asks questions
+- It answers at 10 tokens per second, or 3 once the conversation gets long. You can read along, and make tea
+- Claude Code sends about 32,000 tokens of its own instructions before my friend has said hello
+- One request at a time. "Reply with OK" once timed out because it was queued behind a longer answer, which is also how my group projects work
+- The traffic went from Windows, through Cloudflare, through my laptop, to the GPU. My laptop had to stay on for any of this to work. See above for the condition of my laptop
+- `brev stop` doesn't work on that machine, so the choices were deleting everything or burning credits. I forgot it overnight and it ate $50 worth of credits, serving nobody, at full price
+- The docs have benchmarks, a security page and a list of pitfalls, for a user base of one
+
+[Repo](https://github.com/omarbounawarapy/qwen-coder-serve)
 
 ---
 
