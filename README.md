@@ -14,8 +14,8 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 
 I was interviewing at Amazon, as a quant, and at defence companies. I stopped, for the good of all three industries.
 
-- **Amazon:** because every answer has to be a story about a time I showed leadership. The last thing I led was a process, and I killed it. Their last email told me to keep track of my application "if" I had completed it, so neither of us is sure
-- **Quant:** because one trading company rejected me, so I applied again, and two days later I learned there is an 8-month waiting period. I'm the only asset they've ever refused to buy twice in one week
+- **Amazon:** because the test is on HackerRank with Node, and I only suffer on Codeforces in C++. I didn't do it. Their last email told me to keep track of my application "if" I had completed it, so neither of us is sure
+- **Quant:** because one trading company wanted me to do maths for 20 minutes on webcam, with no calculator and no going back to a previous question, which is also how they lose money
 - **Defence:** because they went with other candidates and suggested I follow them on LinkedIn, so that's how I'll find out if there's a war
 - **A company in Mexico City:** because my video interview wouldn't upload. They sent three reminders and a fresh link. Nobody has ever believed in me like that automated email
 
