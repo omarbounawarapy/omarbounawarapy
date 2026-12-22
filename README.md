@@ -14,10 +14,10 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 
 I was interviewing at Amazon, as a quant, and at defence companies. I stopped, for the good of all three industries.
 
-- **Amazon:** because every answer has to be a story about a time I showed leadership. I'm a backend developer. The last thing I led was a process, and I killed it. The role was in Sydney, and their last email told me to keep track of my application "if" I had completed it, so neither of us is sure. I've been keeping track since August. It hasn't moved
-- **Quant:** because one trading company wanted me to do maths for 20 minutes on webcam, with no calculator and no going back to a previous question, which is also how they lose money. Another one rejected me, so I applied again, and two days later I learned there is an 8-month waiting period. I'm the only asset they've ever refused to buy twice in one week
-- **Defence:** because the job description says "mission-critical" eleven times and never says what the mission is. They went with other candidates and suggested I follow them on LinkedIn, so that's how I'll find out if there's a war
-- **A company in Mexico City:** because they did want a video interview, and my video wouldn't upload. They sent three reminders and a fresh link. Nobody has ever believed in me like that automated email
+- **Amazon:** because every answer has to be a story about a time I showed leadership. The last thing I led was a process, and I killed it. Their last email told me to keep track of my application "if" I had completed it, so neither of us is sure
+- **Quant:** because one trading company rejected me, so I applied again, and two days later I learned there is an 8-month waiting period. I'm the only asset they've ever refused to buy twice in one week
+- **Defence:** because they went with other candidates and suggested I follow them on LinkedIn, so that's how I'll find out if there's a war
+- **A company in Mexico City:** because my video interview wouldn't upload. They sent three reminders and a fresh link. Nobody has ever believed in me like that automated email
 
 ---
 
@@ -30,9 +30,6 @@ I was interviewing at Amazon, as a quant, and at defence companies. I stopped, f
 - A cheap embedding filter screens every page, and the LLM only gets the ones the filter can't decide on, because LLM calls cost money
 - Enterprise-grade OpenRouter key rotation with a cooldown on every key, all of it protecting a budget of exactly $0. The evaluated run used a free model
 - It reads robots.txt, honours crawl delays, backs off on 429s and adds random jitter so it never knocks twice at once. Impeccable manners, none of which I have ever used
-- 13 pipelines share one async event bus and mostly get along
-- A live React/D3 graph lets you watch it crawl, which is more fun than it should be
-- It got about 40x faster when I let it fetch more than one page at a time
 - I defended it as my final-year project, then made about 700 more commits. Nobody asked
 
 [Repo](https://github.com/omarbounawarapy/CrawlViz)
@@ -45,7 +42,6 @@ I was interviewing at Amazon, as a quant, and at defence companies. I stopped, f
 
 - Scoring is plain if/else rules, so no model gets to decide which company is in trouble
 - 17x faster once it stopped committing to the database after every single row. Everyone knew this but me
-- Run it twice on the same input and you get the same answer, which is more than most LLMs can promise
 
 [Demo video](https://drive.google.com/file/d/1pDHOMM-HOdADbsOL1z3_fMRcbcmwycKZ/view)
 
@@ -58,9 +54,6 @@ I was interviewing at Amazon, as a quant, and at defence companies. I stopped, f
 - An LLM reads the chat and XGBoost does the scoring
 - Any reason it gives has to be quoted from the actual chat, so it can't invent a customer's bad attitude
 - When every LLM provider is down, it falls back to plain if-statements, which have never had an outage
-- The safety classifier never sees the customer's message, so nobody can sweet-talk it
-- It has a detector for AI agents that mark unfinished work as done. I relate to the agents
-- Built on synthetic data, so no real customer has been accused of anything
 
 [Live demo](https://wasel.runs-on.dev)
 
@@ -70,7 +63,6 @@ I was interviewing at Amazon, as a quant, and at defence companies. I stopped, f
 
 `solo` Turns invoice PDFs into JSON, CSV or Excel. No two companies agree on what an invoice looks like, hence the 209 regression tests.
 
-- Reads invoices laid out as tables and invoices written as paragraphs
 - Knows that 1.234,56 and 1,234.56 are the same number
 - No OCR, LLM, database or UI, so the same PDF always gives the same output. It does have strong opinions about decimal commas
 
@@ -84,7 +76,6 @@ I was interviewing at Amazon, as a quant, and at defence companies. I stopped, f
 
 - Boolean and TF-IDF retrieval. No BM25 yet, and the "yet" has been there since July
 - Boolean queries go through a hand-written tokenizer, AST builder and RPN evaluator with operator precedence, a full compiler pipeline for a language whose entire vocabulary is AND, OR and NOT. I never took a compilers course, so all of it runs on "mm, yep, this feels right"
-- I wrote the significance test myself, since the standard library doesn't ship one
 - It refuses to compare two runs that differ in more than one setting, which makes it the most rigorous researcher on the team
 
 [Repo](https://github.com/omarbounawarapy/IR-lab)
@@ -98,11 +89,9 @@ I was interviewing at Amazon, as a quant, and at defence companies. I stopped, f
 `retired` Rockstar spent over a decade making GTA 6. I spent 19,000 lines of Python making sure nobody had to watch it for longer than a minute. The factory wrote, narrated, edited and uploaded Arabic Shorts by itself, and got over 600k views in a few days. Then I got bored, which is the one thing I hadn't automated.
 
 - One AI agent writes the Short, and a second one reviews it and sends it back with notes. They have 105 tools between them and still needed a meeting
-- The shots are picked with Viterbi, an algorithm from 1967 built for decoding noisy signals. I use it so a video about Lucia's fridge has proper continuity
 - To find the good part of a 35-hour stream, it measures screaming, gunfire and how fast chat types 💀 and هههه. Then it rewinds 8 seconds, because chat needs time to process its feelings
-- Cuts land on the beat, and the music drops out before the plot twist. See above: fridge
 - The narrator can't pronounce "Grand", in a channel about Grand Theft Auto. The code misspells it on purpose and we don't talk about it
-- Five kinds of computer vision and audio models shared a laptop with 7.5 GB of RAM. I once ran three heavy jobs together and the laptop chose to reboot. They now wait in line, like at any public office
+- Five kinds of computer vision and audio models shared a laptop with 7.5 GB of RAM. I once ran three heavy jobs together and the laptop chose to reboot
 
 <br>
 
@@ -110,14 +99,10 @@ I was interviewing at Amazon, as a quant, and at defence companies. I stopped, f
 
 `personal, clearly` Spotify has a shuffle button. I have 30,424 songs, 196 playlists and 17,000 lines of Python, and I still skip the first track.
 
-- To decide if a song suits Elden Ring, it checks the mood with a neural network, and looks for trap with guitars in it. You know, the way people normally listen to music
-- It also runs TF-IDF between the songs and the plot of the game, because if you are brave enough, everything is information retrieval
-- LLM agents read the lyrics of about 5,000 songs and tagged them from a list of 202 themes. Somewhere in a data centre, a language model has formed an opinion about my deathcore
+- To pick songs for a game's playlist, it runs TF-IDF between them and the plot, because if you are brave enough, everything is information retrieval
 - 236,312 lyric embeddings later, Michael Jackson is in the Scarface playlist
-- Every playlist is ordered by tempo, energy and harmonic key, for a dance floor that is me, sitting down
-- Songs with no album get investigated through Deezer, MusicBrainz and computer vision on the cover art. If all three fail, the album is named after the song and the case is closed
-- A script gets playlists onto my phone by tapping through the app's menus, 45 seconds each, like a very patient ghost. The phone still has the old playlists
-- I wrote the answer key myself and it scores 16 out of 31. I'm considering changing my taste, since the code is finished
+- A script gets playlists onto my phone by tapping through the app's menus, 45 seconds each. The phone still has the old playlists
+- I wrote the matcher's answer key myself and it scores 16 out of 31. I'm considering changing my taste, since the code is finished
 
 <br>
 
@@ -125,9 +110,6 @@ I was interviewing at Amazon, as a quant, and at defence companies. I stopped, f
 
 `patient: my laptop` Chrome took 45 seconds to open. A normal person closes some tabs. I opened an inquiry, from firmware to browser history, and published 66 numbered findings. The main suspect was the music project above, so I was also the main suspect.
 
-- Chrome's history was in 15,483 pieces and took 105 seconds to read. A script now checks on it at every login, which is more follow-up care than I've ever had
-- Defragmenting the big programs barely helped, so I rewrote them on disk uncompressed. One of them loads about 4x faster, and I have told everyone
-- The boot image was 160 MB, mostly firmware for graphics cards I can't afford. It's 54 MB now, and I still can't afford them
 - The fix script has a dry run, backups and a quarantine folder. It asked if it could remove 3 packages, I said yes with full confidence, and `dnf` removed 313, including the PDF reader
 - My AI assistant is banned from using `find`. It went looking for a font and was gone for 22 minutes
 - Boot went from 3 min 21 s to 2 min 12 s. At this rate the work pays for itself in a few years, or I could buy the SSD the report recommends
@@ -138,13 +120,9 @@ I was interviewing at Amazon, as a quant, and at defence companies. I stopped, f
 
 `a favour that escalated` I had some NVIDIA Brev credits sitting there and my friend wanted to use Claude Code. I could have sent a link to the pricing page. I rented a 48 GB data centre GPU and put a different model inside Claude Code.
 
-- It serves Qwen3-Coder-Next through llama.cpp, which speaks Anthropic's API well enough that Claude Code never asks questions
 - It answers at 10 tokens per second, or 3 once the conversation gets long. You can read along, and make tea
-- Claude Code sends about 32,000 tokens of its own instructions before my friend has said hello
-- One request at a time. "Reply with OK" once timed out because it was queued behind a longer answer, which is also how my group projects work
-- The traffic went from Windows, through Cloudflare, through my laptop, to the GPU. My laptop had to stay on for any of this to work. See above for the condition of my laptop
+- The traffic went from Windows, through Cloudflare, through my laptop, to the GPU. My laptop had to stay on for any of this to work. See above for its condition
 - `brev stop` doesn't work on that machine, so the choices were deleting everything or burning credits. I forgot it overnight and it ate $50 worth of credits, serving nobody, at full price
-- The docs have benchmarks, a security page and a list of pitfalls, for a user base of one
 
 [Repo](https://github.com/omarbounawarapy/qwen-coder-serve)
 
