@@ -6,6 +6,13 @@
 
 <a href="https://user-badge.committers.top/tunisia/omarbounawarapy"><img src="https://img.shields.io/badge/dynamic/xml?url=https%3A%2F%2Fuser-badge.committers.top%2Ftunisia%2Fomarbounawarapy.svg&amp;query=substring-before%28%28%2F%2F%2A%5Blocal-name%28%29%3D%27text%27%5D%29%5Blast%28%29%5D%2C%20%27%20%28%27%29&amp;label=committers.top&amp;style=for-the-badge&amp;logo=github&amp;logoColor=d4a72c&amp;labelColor=161b22&amp;color=d4a72c" width="400" alt="committers.top rank in Tunisia" title="Rank in Tunisia by public commits" /></a>
 
+<p>
+  <a href="https://github.com/scrapy/scrapyd/pull/579"><img src="assets/contributed-to/logo-scrapy.png" width="56" alt="Scrapy" title="Merged into Scrapy (scrapyd)" /></a>
+  <a href="https://github.com/unclecode/crawl4ai/pull/2327"><img src="assets/contributed-to/logo-crawl4ai.png" width="56" alt="Crawl4AI" title="Merged into Crawl4AI" /></a>
+  <a href="https://github.com/terrier-org/terrier-core/pull/271"><img src="assets/contributed-to/logo-terrier.png" width="56" alt="Terrier" title="Merged into Terrier" /></a>
+  <a href="https://github.com/apache/stormcrawler/pull/2244"><img src="assets/contributed-to/logo-stormcrawler.png" width="56" alt="StormCrawler" title="Merged into Apache StormCrawler" /></a>
+</p>
+
 Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If you didn't recognise him, congratulations on your social life.
 
 [GitHub](https://github.com/omarbounawarapy) · [LinkedIn](https://www.linkedin.com/in/omar-bounawara-py) · [Email](mailto:omar.bounawara.py@gmail.com)
