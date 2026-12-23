@@ -8,17 +8,9 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 
 [GitHub](https://github.com/omarbounawarapy) · [LinkedIn](https://www.linkedin.com/in/omar-bounawara-py) · [Email](mailto:omar.bounawara.py@gmail.com)
 
+[![committers.top badge](https://user-badge.committers.top/tunisia/omarbounawarapy.svg)](https://user-badge.committers.top/tunisia/omarbounawarapy)
+
 </div>
-
-## Why I'm not at your favourite company
-
-I was interviewing at Amazon, as a quant, and at defence companies. I stopped, for the good of all three industries.
-
-- **Amazon:** the test is on HackerRank with Node, not Codeforces with C++, so I didn't do it
-- **Quant:** they wanted 20 minutes of maths on webcam with no calculator, which is also how they lose money
-- **Defence:** the job description says "mission-critical" eleven times and never says what the mission is
-
----
 
 ## Works on my machine
 
@@ -200,3 +192,13 @@ The maintainers read it and merged it anyway.
 The Tunisian starter pack: <img src="https://flagcdn.com/w80/tn.png" width="22" align="top" alt="" /> Arabic, <img src="https://flagcdn.com/w80/fr.png" width="22" align="top" alt="" /> French and <img src="https://flagcdn.com/w80/gb.png" width="22" align="top" alt="" /> English.
 
 Computer engineering graduate from ISI, Université de Tunis El Manar. I haven't gone to pick up the diploma yet.
+
+---
+
+## Why I'm not at your favourite company
+
+I was interviewing at Amazon, as a quant, and at defence companies. I stopped, for the good of all three industries.
+
+- **Amazon:** the test is on HackerRank with Node, not Codeforces with C++, so I didn't do it
+- **Quant:** they wanted 20 minutes of maths on webcam with no calculator, which is also how they lose money
+- **Defence:** the job description says "mission-critical" eleven times and never says what the mission is
