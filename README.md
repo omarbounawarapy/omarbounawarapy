@@ -155,43 +155,45 @@ The maintainers read it and merged it anyway.
 **Every day**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python" height="36" alt="" title="Python" />
-  <img src="https://skillicons.dev/icons?i=fastapi" height="36" alt="" title="FastAPI" />
-  <img src="https://skillicons.dev/icons?i=sqlite" height="36" alt="" title="SQLite" />
-  <img src="assets/stack/sql.svg" height="36" alt="" title="SQL" />
-  <img src="https://skillicons.dev/icons?i=git" height="36" alt="" title="Git" />
-  <img src="https://skillicons.dev/icons?i=linux" height="36" alt="" title="Linux" />
-  <img src="https://skillicons.dev/icons?i=githubactions" height="36" alt="" title="GitHub Actions" />
-  <img src="assets/stack/pytest.svg" height="36" alt="" title="pytest" />
-  <br>
-  Python · FastAPI · SQLite · SQL · Git · Linux · GitHub Actions · pytest
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/SQL-336791?style=flat-square" alt="SQL" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&amp;logo=git&amp;logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&amp;logo=linux&amp;logoColor=black" alt="Linux" />
+  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&amp;logo=pytest&amp;logoColor=white" alt="pytest" />
 </p>
 
 **When a project insists**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=react" height="36" alt="" title="React" />
-  <img src="https://skillicons.dev/icons?i=docker" height="36" alt="" title="Docker" />
-  <img src="assets/stack/aiohttp.svg" height="36" alt="" title="aiohttp" />
-  <img src="assets/stack/pandas.svg" height="36" alt="" title="Pandas" />
-  <img src="assets/stack/spark.svg" height="36" alt="" title="PySpark" />
-  <img src="assets/stack/pydantic.svg" height="36" alt="" title="Pydantic" />
-  <img src="https://skillicons.dev/icons?i=sklearn" height="36" alt="" title="scikit-learn" />
-  <img src="assets/stack/openrouter.svg" height="36" alt="" title="OpenRouter" />
-  <br>
-  React · Docker · aiohttp · Pandas · PySpark · Pydantic · scikit-learn · OpenRouter
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&amp;logo=docker&amp;logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/aiohttp-2C5BB4?style=flat-square&amp;logo=aiohttp&amp;logoColor=white" alt="aiohttp" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&amp;logo=pandas&amp;logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&amp;logo=apachespark&amp;logoColor=white" alt="PySpark" />
+  <img src="https://img.shields.io/badge/Pydantic-E92063?style=flat-square&amp;logo=pydantic&amp;logoColor=white" alt="Pydantic" />
+  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&amp;logo=scikitlearn&amp;logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/OpenRouter-6566F1?style=flat-square&amp;logo=openrouter&amp;logoColor=white" alt="OpenRouter" />
 </p>
 
 **Currently losing to**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=js" height="36" alt="" title="JavaScript" />
-  <img src="https://skillicons.dev/icons?i=tailwind" height="36" alt="" title="Tailwind CSS" />
-  <img src="https://skillicons.dev/icons?i=java" height="36" alt="" title="Java" />
-  <img src="assets/stack/langchain.svg" height="36" alt="" title="LangChain" />
-  <img src="assets/stack/huggingface.svg" height="36" alt="" title="Hugging Face" />
-  <br>
-  JavaScript · Tailwind CSS · Java · LangChain · Hugging Face
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&amp;logo=javascript&amp;logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&amp;logo=tailwindcss&amp;logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&amp;logo=langchain&amp;logoColor=white" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=black" alt="Hugging Face" />
+</p>
+
+---
+
+## Days I went outside
+
+<p align="center">
+  <a href="https://github.com/omarbounawarapy"><img src="https://streak-stats.demolab.com?user=omarbounawarapy&amp;theme=github-dark&amp;hide_border=true" width="495" alt="Total GitHub contributions, current streak and longest streak" /></a>
 </p>
 
 ---
