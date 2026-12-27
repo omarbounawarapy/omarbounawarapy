@@ -1,0 +1,25 @@
+name: Update rank badge
+
+on:
+  schedule:
+    - cron: "23 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/update_rank_badge.py
+      - name: Commit if the rank changed
+        run: |
+          git add assets/committers-rank.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "omarbounawarapy"
+          git config user.email "omar.bounawara.py@gmail.com"
+          git commit -m "Update committers.top rank"
+          git push
