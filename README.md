@@ -2,9 +2,9 @@
 
 # OmarBounawara.py
 
-**python developer for 8 years, or any other language I decide to use that week**
+### Python developer for 8 years
 
-<a href="https://committers.top/tunisia#omarbounawarapy"><img src="assets/committers-rank.svg" width="400" alt="Rank in Tunisia by public commits over the past year" title="Public commits over the past year, ranked by committers.top" /></a>
+<a href="https://committers.top/tunisia#omarbounawarapy"><img src="assets/committers-rank.svg" width="470" alt="Rank in Tunisia by public commits over the past year" title="Public commits over the past year, ranked by committers.top" /></a>
 
 <p>
   <a href="https://github.com/scrapy/scrapyd/pull/579"><img src="assets/contributed-to/logo-scrapy.png" width="56" alt="Scrapy" title="Merged into Scrapy (scrapyd)" /></a>
