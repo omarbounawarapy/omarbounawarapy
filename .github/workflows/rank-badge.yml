@@ -15,11 +15,11 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/update_rank_badge.py
-      - name: Commit if the rank changed
+      - name: Commit if the badge changed
         run: |
           git add assets/committers-rank.svg
           git diff --cached --quiet && exit 0
           git config user.name "omarbounawarapy"
           git config user.email "omar.bounawara.py@gmail.com"
-          git commit -m "Update committers.top rank"
+          git commit -m "Update rank badge"
           git push

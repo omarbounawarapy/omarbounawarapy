@@ -40,32 +40,43 @@ def fetch(url, tries=3):
     sys.exit(f"could not read {url}")
 
 
-def find_rank(html):
-    match = re.search(rf'<tr id="{re.escape(USER)}">\s*<td>(\d+)\.</td>', html)
-    if not match:
+def find_entry(html):
+    """Return the user's rank and public commits over the past year."""
+    row = re.search(rf'<tr id="{re.escape(USER)}">(.*?)</tr>', html, re.S)
+    cells = re.findall(r"<td>(.*?)</td>", row.group(1), re.S) if row else []
+    if len(cells) < 3:
         sys.exit(f"{USER} not found on {URL}")
-    return int(match.group(1))
+    return int(cells[0].strip().rstrip(".")), int(cells[2].strip())
 
 
-def render(rank):
-    value = f"{COUNTRY.upper()} #{rank}"
-    left, right = 156, 24 + 9 * len(value)
+def shorten(commits):
+    """Round down to the hundred, so the badge doesn't change every day."""
+    if commits < 1000:
+        return f"{commits // 100 * 100}+"
+    return f"{commits // 100 / 10:g}K+"
+
+
+def render(rank, commits):
+    place = f"#{rank} IN {COUNTRY.upper()}"
+    count = f"{shorten(commits)} PUBLIC COMMITS IN A YEAR"
+    place_width, count_width = round(8.4 * len(place)), round(7.6 * len(count))
+    left, right = 29 + place_width + 12, count_width + 24
     width = left + right
-    title = f"committers.top: {value}"
+    title = f"{place}, {count} (committers.top)"
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="28" viewBox="0 0 {width} 28" role="img" aria-label="{title}">
   <title>{title}</title>
   <path fill="#161b22" d="M0 0h{left}v28H0z"/>
   <path fill="#d4a72c" d="M{left} 0h{right}v28H{left}z"/>
   <path fill="#d4a72c" transform="translate(9 7) scale(.5833)" d="{GITHUB_ICON}"/>
-  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" text-anchor="middle">
-    <text x="{(29 + left - 9) / 2:g}" y="17.5" fill="#fff" textLength="{left - 38}">COMMITTERS.TOP</text>
-    <text x="{left + right / 2:g}" y="17.5" fill="#161b22" font-weight="bold" textLength="{right - 24}">{value}</text>
+  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" font-weight="bold">
+    <text x="29" y="17.5" fill="#fff" textLength="{place_width}">{place}</text>
+    <text x="{left + 12}" y="17.5" fill="#161b22" textLength="{count_width}">{count}</text>
   </g>
 </svg>
 """
 
 
 if __name__ == "__main__":
-    rank = find_rank(fetch(URL))
-    OUT.write_text(render(rank), encoding="utf-8")
-    print(f"rank {rank} written to {OUT.name}")
+    rank, commits = find_entry(fetch(URL))
+    OUT.write_text(render(rank, commits), encoding="utf-8")
+    print(f"rank {rank}, {commits} commits written to {OUT.name}")
