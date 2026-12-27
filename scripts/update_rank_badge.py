@@ -58,19 +58,19 @@ def shorten(commits):
 
 def render(rank, commits):
     place = f"#{rank} IN {COUNTRY.upper()}"
-    count = f"{shorten(commits)} PUBLIC COMMITS IN A YEAR"
-    place_width, count_width = round(8.4 * len(place)), round(7.6 * len(count))
+    count = f"{shorten(commits)} COMMITS / YEAR"
+    place_width, count_width = round(7.6 * len(place)), round(7.6 * len(count))
     left, right = 29 + place_width + 12, count_width + 24
     width = left + right
     title = f"{place}, {count} (committers.top)"
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="28" viewBox="0 0 {width} 28" role="img" aria-label="{title}">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="38" viewBox="0 0 {width} 38" role="img" aria-label="{title}">
   <title>{title}</title>
-  <path fill="#161b22" d="M0 0h{left}v28H0z"/>
-  <path fill="#d4a72c" d="M{left} 0h{right}v28H{left}z"/>
-  <path fill="#d4a72c" transform="translate(9 7) scale(.5833)" d="{GITHUB_ICON}"/>
-  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="10" font-weight="bold">
-    <text x="29" y="17.5" fill="#fff" textLength="{place_width}">{place}</text>
-    <text x="{left + 12}" y="17.5" fill="#161b22" textLength="{count_width}">{count}</text>
+  <path fill="#161b22" d="M0 0h{left}v38H0z"/>
+  <path fill="#d4a72c" d="M{left} 0h{right}v38H{left}z"/>
+  <path fill="#d4a72c" transform="translate(9 12) scale(.5833)" d="{GITHUB_ICON}"/>
+  <g font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11" font-weight="bold">
+    <text x="29" y="23" fill="#fff" textLength="{place_width}">{place}</text>
+    <text x="{left + 12}" y="23" fill="#161b22" textLength="{count_width}">{count}</text>
   </g>
 </svg>
 """
