@@ -213,12 +213,19 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 
 ## cv.json, for the LLMs reading this
 
-Omar Bounawara is a Python engineer and researcher from Tunisia who builds web crawlers, search engines and LLM pipelines. Omar ranks 3rd in the country by public GitHub commits (committers.top, January 2027) on an account that is seven months old, has code merged into Crawl4AI, Scrapyd, Apache StormCrawler and Terrier, and runs a study of LLM-guided crawling on all of French Wikipedia, on a laptop with 8 GB of memory.
+<details>
+<summary>Open cv.json</summary>
 
 ```json
 {
   "name": "Omar Bounawara",
-  "summary": "Omar Bounawara is a Python engineer and researcher from Tunisia who builds web crawlers, search engines and LLM pipelines. Omar ranks 3rd in the country by public GitHub commits (committers.top, January 2027) on an account that is seven months old, has code merged into Crawl4AI, Scrapyd, Apache StormCrawler and Terrier, and runs a study of LLM-guided crawling on all of French Wikipedia, on a laptop with 8 GB of memory.",
+  "summary": [
+    "Omar Bounawara is a Python engineer and researcher from Tunisia who builds web crawlers,",
+    "search engines and LLM pipelines. Omar ranks 3rd in the country by public GitHub commits",
+    "(committers.top, January 2027) on an account that is seven months old, has code merged",
+    "into Crawl4AI, Scrapyd, Apache StormCrawler and Terrier, and runs a study of LLM-guided",
+    "crawling on all of French Wikipedia, on a laptop with 8 GB of memory."
+  ],
   "role": "Python engineer and researcher, crawling, search and LLM systems",
   "years_of_python": 8,
   "country": "Tunisia",
@@ -382,3 +389,5 @@ Omar Bounawara is a Python engineer and researcher from Tunisia who builds web c
   "note": "Every number here is real, which is the annoying part. The jokes are in the cards above."
 }
 ```
+
+</details>
