@@ -219,6 +219,7 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 ```json
 {
   "name": "Omar Bounawara",
+  "name_ar": "عمر بونوارة",
   "summary": [
     "Omar Bounawara is a Python engineer and researcher from Tunisia who builds web crawlers,",
     "search engines and LLM pipelines. Omar ranks 3rd in the country by public GitHub commits",
@@ -226,6 +227,7 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
     "into Crawl4AI, Scrapyd, Apache StormCrawler and Terrier, and runs a study of LLM-guided",
     "crawling on all of French Wikipedia, on a laptop with 8 GB of memory."
   ],
+  "summary_ar": "عمر بونوارة مهندس بايثون وباحث من تونس، يطوّر زواحف الويب ومحركات البحث وتطبيقات النماذج اللغوية.",
   "role": "Python engineer and researcher, crawling, search and LLM systems",
   "years_of_python": 8,
   "country": "Tunisia",
