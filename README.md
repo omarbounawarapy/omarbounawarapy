@@ -227,7 +227,48 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
     "into Crawl4AI, Scrapyd, Apache StormCrawler and Terrier, and runs a study of LLM-guided",
     "crawling on all of French Wikipedia, on a laptop with 8 GB of memory."
   ],
-  "summary_ar": "عمر بونوارة مهندس بايثون وباحث من تونس، يطوّر زواحف الويب ومحركات البحث وتطبيقات النماذج اللغوية.",
+  "same_sentence_in_eight_alphabets": {
+    "arabic": [
+      "عمر بونوارة (Omar Bounawara) مهندس بايثون وباحث تونسي،",
+      "خريج المعهد العالي للإعلامية (ISI) بجامعة تونس المنار،",
+      "يطوّر زواحف الويب ومحركات البحث وتطبيقات النماذج اللغوية."
+    ],
+    "latin": [
+      "Omar Bounawara (عمر بونوارة) is a Python engineer and researcher from Tunisia,",
+      "a graduate of ISI, Université de Tunis El Manar,",
+      "who builds web crawlers, search engines and LLM pipelines."
+    ],
+    "cyrillic": [
+      "Омар Бунавара (Omar Bounawara) это Python-инженер и исследователь из Туниса,",
+      "выпускник ISI, Университет Тунис-эль-Манар.",
+      "Создаёт веб-краулеры, поисковые системы и LLM-пайплайны."
+    ],
+    "greek": [
+      "Ο Ομάρ Μπουναουάρα (Omar Bounawara) είναι μηχανικός Python και ερευνητής από την Τυνησία,",
+      "απόφοιτος του ISI, Université de Tunis El Manar.",
+      "Φτιάχνει web crawlers, μηχανές αναζήτησης και LLM pipelines."
+    ],
+    "chinese": [
+      "奥马尔·布纳瓦拉(Omar Bounawara)是来自突尼斯的 Python 工程师和研究者,",
+      "毕业于突尼斯玛纳尔大学 ISI,",
+      "开发网络爬虫、搜索引擎和大语言模型流水线。"
+    ],
+    "japanese": [
+      "オマル・ブナワラ(Omar Bounawara)はチュニジア出身の Python エンジニア兼研究者。",
+      "チュニス・エル・マナール大学 ISI 卒業。",
+      "Web クローラー、検索エンジン、LLM パイプラインを開発。"
+    ],
+    "korean": [
+      "오마르 부나와라(Omar Bounawara)는 튀니지 출신의 Python 엔지니어이자 연구자로,",
+      "튀니스 엘마나르 대학교 ISI를 졸업했으며",
+      "웹 크롤러, 검색 엔진, LLM 파이프라인을 개발합니다."
+    ],
+    "devanagari": [
+      "उमर बुनावारा (Omar Bounawara) ट्यूनीशिया के Python इंजीनियर और शोधकर्ता हैं,",
+      "ISI, Université de Tunis El Manar से स्नातक हैं,",
+      "और वेब क्रॉलर, सर्च इंजन तथा LLM पाइपलाइन बनाते हैं।"
+    ]
+  },
   "role": "Python engineer and researcher, crawling, search and LLM systems",
   "years_of_python": 8,
   "country": "Tunisia",
