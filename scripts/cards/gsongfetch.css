@@ -1,0 +1,6 @@
+@import "@gs/index.css";
+@source "@SRC@/gsongfetch/web/src";
+@source "./gsongfetch.tsx";
+
+:root { color-scheme: normal; }
+body { background: transparent !important; }

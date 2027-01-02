@@ -1,0 +1,239 @@
+{
+  "crawlviz": {
+    "title": "CrawlViz",
+    "tag": "research project",
+    "lead": "A crawler that decides whether each link deserves a visit. It found 50,828 and visited 539.",
+    "points": [
+      "All of French Wikipedia sits on my laptop, 2.8 million articles and 77 million links, so I can measure where an LLM helps a crawler and where it only costs money",
+      "A cheap embedding filter reads every page, and the LLM only gets the hard links. Every answer is saved, so a crawl can be replayed",
+      "Reads robots.txt, honours crawl delays and backs off on 429s. I have never used any of these manners",
+      "Enterprise-grade OpenRouter key rotation, protecting a budget of exactly $0",
+      "It was my final-year project. I defended it and kept going: 1,900 commits and 1,600 Python tests so far. Nobody asked"
+    ],
+    "icon": "logo-crawlviz.png",
+    "links": [
+      {
+        "label": "Crawl the code",
+        "where": "github.com/omarbounawarapy/CrawlViz",
+        "url": "https://github.com/omarbounawarapy/CrawlViz",
+        "icon": "arrow-up-right"
+      }
+    ]
+  },
+  "bodacc": {
+    "title": "French Legal Announcements",
+    "tag": "client",
+    "lead": "Sorts and scores every company sale, bankruptcy and liquidation in France's official bulletin.",
+    "points": [
+      "318,962 records, a month of real data, zero errors. I checked the logs three times",
+      "Scoring is plain if/else rules, so no model gets to decide which company is in trouble",
+      "17x faster once it stopped committing to the database after every row. Everyone knew this but me"
+    ],
+    "icon": "scale",
+    "links": [
+      {
+        "label": "Watch the demo",
+        "where": "video on Google Drive",
+        "url": "https://drive.google.com/file/d/1pDHOMM-HOdADbsOL1z3_fMRcbcmwycKZ/view",
+        "icon": "arrow-up-right"
+      }
+    ]
+  },
+  "wasel": {
+    "title": "Wasel",
+    "tag": "team of 5, in spirit",
+    "lead": "Reads a customer's chat in Darija, Arabizi or French and predicts if they'll refuse the parcel.",
+    "points": [
+      "An LLM reads the chat, XGBoost does the scoring, and a 476-case evaluation gate judges them both",
+      "Every reason has to be quoted from the chat, so it can't invent a customer's bad attitude",
+      "When every LLM provider is down, it falls back to if-statements, which have never had an outage"
+    ],
+    "icon": "logo-wasel.png",
+    "links": [
+      {
+        "label": "Try the live demo",
+        "where": "wasel.runs-on.dev",
+        "url": "https://wasel.runs-on.dev",
+        "icon": "arrow-up-right"
+      }
+    ]
+  },
+  "invoice": {
+    "title": "Invoice Intake",
+    "tag": "solo",
+    "lead": "Turns invoice PDFs into JSON, CSV or Excel, with 209 regression tests because no two invoices agree.",
+    "points": [
+      "Knows that 1.234,56 and 1,234.56 are the same number, and has strong opinions about it",
+      "No OCR, LLM, database or UI, so the same PDF always gives the same output"
+    ],
+    "icon": "file-text",
+    "links": [
+      {
+        "label": "Audit the code",
+        "where": "github.com/omarbounawarapy/invoice_intake_automation_tool",
+        "url": "https://github.com/omarbounawarapy/invoice_intake_automation_tool",
+        "icon": "arrow-up-right"
+      }
+    ]
+  },
+  "irlab": {
+    "title": "IR Lab",
+    "tag": "from scratch",
+    "lead": "A small search engine framework that uses only the Python standard library.",
+    "points": [
+      "Boolean and TF-IDF retrieval. No BM25 yet, and the \"yet\" has been there since July",
+      "A full compiler pipeline for a language whose entire vocabulary is AND, OR and NOT",
+      "I never took a compilers course, so all of it runs on \"mm, yep, this feels right\"",
+      "Refuses to compare runs that differ in more than one setting, so it's the most rigorous researcher here"
+    ],
+    "icon": "logo-irlab.png",
+    "links": [
+      {
+        "label": "Search the code",
+        "where": "github.com/omarbounawarapy/IR-lab",
+        "url": "https://github.com/omarbounawarapy/IR-lab",
+        "icon": "arrow-up-right"
+      }
+    ]
+  },
+  "songfetch": {
+    "title": "songfetch",
+    "tag": "I'm a PyPI dev now",
+    "lead": "Give it a list of albums and it finds every song on YouTube, tags it and adds the cover.",
+    "points": [
+      "Compares each download with a 30-second preview, so the live version from a wedding doesn't get in",
+      "Takes a song every 13 seconds, because YouTube counts. After 5 errors in a row it goes quiet for 20 minutes",
+      "Had three releases in its first 31 minutes on PyPI, so yes, I tested in production"
+    ],
+    "icon": "disc-3",
+    "links": [
+      {
+        "label": "pip install songfetch",
+        "where": "on PyPI",
+        "url": "https://pypi.org/project/songfetch/",
+        "icon": "arrow-up-right"
+      },
+      {
+        "label": "Fetch the code",
+        "where": "on GitHub",
+        "url": "https://github.com/omarbounawarapy/songfetch",
+        "icon": "arrow-up-right"
+      }
+    ]
+  },
+  "gsongfetch": {
+    "title": "Gsongfetch",
+    "tag": "azaizoz's app, my engine",
+    "lead": "A web app on top of songfetch, for people who have a mouse and intend to use it.",
+    "points": [
+      "Queue albums, sort out the doubtful downloads and play it all from your PC or phone, even offline",
+      "I sent an equalizer, sound presets and a Linux desktop app. The pull requests are open, so be nice to azaizoz"
+    ],
+    "icon": "logo-gsongfetch.png",
+    "links": [
+      {
+        "label": "Visit azaizoz's repo",
+        "where": "github.com/azaizoz/Gsongfetch",
+        "url": "https://github.com/azaizoz/Gsongfetch",
+        "icon": "arrow-up-right"
+      }
+    ]
+  },
+  "gta": {
+    "title": "GTA 6 Shorts Factory",
+    "tag": "retired",
+    "lead": "19,000 lines of Python that made Arabic Shorts by itself. 600k views in a few days, then I got bored.",
+    "points": [
+      "One AI agent writes, another reviews. They have 105 tools between them and still needed a meeting",
+      "Finds the good part of a stream by measuring screaming, gunfire and how fast chat types 💀 and هههه",
+      "The narrator can't pronounce \"Grand\", in a channel about Grand Theft Auto",
+      "I once ran three heavy jobs together and the laptop chose to reboot"
+    ],
+    "icon": "gamepad-2",
+    "links": []
+  },
+  "music": {
+    "title": "Music Library",
+    "tag": "personal, clearly",
+    "lead": "41,761 songs, 525 playlists, 23,000 lines of Python, and I still skip the first track.",
+    "points": [
+      "Matches songs to game plots with TF-IDF, because if you are brave enough, everything is information retrieval",
+      "323,690 lyric embeddings later, $uicideboy$ are in the Scarface playlist",
+      "I wrote the matcher's answer key myself and it scores 15 out of 31. Before the improvements it was 16",
+      "A script taps through my phone's menus to sync playlists. The phone still has old playlists",
+      "So the phone got its own radio app instead: 58 stations, 3,932 songs and no skip button, which solves the first track problem"
+    ],
+    "icon": "music",
+    "links": []
+  },
+  "sysdoc": {
+    "title": "sysdoc",
+    "tag": "patient: my laptop",
+    "lead": "Chrome took 45 seconds to open, so I published 66 findings. The main suspect was my music project.",
+    "points": [
+      "I agreed to remove 3 packages and 313 left, including the PDF reader",
+      "My AI assistant is banned from using find. It went looking for a font and was gone for 22 minutes",
+      "Boot went from 3 min 21 s to 2 min 12 s. The report recommends buying an SSD"
+    ],
+    "icon": "stethoscope",
+    "links": []
+  },
+  "qwen": {
+    "title": "Qwen Coder Serve",
+    "tag": "a favour that escalated",
+    "lead": "I had some NVIDIA Brev credits sitting there and my friend wanted to use Claude Code.",
+    "points": [
+      "So I rented a 48 GB data centre GPU and put a different model inside Claude Code",
+      "It answers at 10 tokens per second, or 3 in a long conversation. You can read along, and make tea",
+      "All the traffic went through my laptop. See above for its condition",
+      "I forgot it overnight and it ate $50 worth of credits, serving nobody, at full price"
+    ],
+    "icon": "server",
+    "links": [
+      {
+        "label": "Serve yourself",
+        "where": "github.com/omarbounawarapy/qwen-coder-serve",
+        "url": "https://github.com/omarbounawarapy/qwen-coder-serve",
+        "icon": "arrow-up-right"
+      }
+    ]
+  },
+  "merged": {
+    "title": "Four merged pull requests",
+    "tag": "open source",
+    "lead": "The maintainers read it and merged it anyway.",
+    "points": [
+      "Scrapy: docs for running scrapyd as a Linux service, so you don't have to guess your way through systemd",
+      "Crawl4AI: fixed proxy passwords with special characters, for people who outgrew password123",
+      "Terrier: dug lost TREC indexing settings out of the Internet Archive. Archaeology, with .properties files",
+      "StormCrawler: made bücher.de and its punycode twin count as one website"
+    ],
+    "icon": "git-merge",
+    "links": [
+      {
+        "label": "scrapyd",
+        "where": "#579",
+        "url": "https://github.com/scrapy/scrapyd/pull/579",
+        "icon": "arrow-up-right"
+      },
+      {
+        "label": "crawl4ai",
+        "where": "#2327",
+        "url": "https://github.com/unclecode/crawl4ai/pull/2327",
+        "icon": "arrow-up-right"
+      },
+      {
+        "label": "terrier-core",
+        "where": "#271",
+        "url": "https://github.com/terrier-org/terrier-core/pull/271",
+        "icon": "arrow-up-right"
+      },
+      {
+        "label": "stormcrawler",
+        "where": "#2244",
+        "url": "https://github.com/apache/stormcrawler/pull/2244",
+        "icon": "arrow-up-right"
+      }
+    ]
+  }
+}

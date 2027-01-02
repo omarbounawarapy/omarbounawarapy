@@ -1,0 +1,10 @@
+@import "@wasel/app/globals.css";
+@source "@SRC@/wasel/web/components";
+@source "./wasel.tsx";
+@font-face { font-family: Geist; font-weight: 400; src: url("@SRC@/wasel/web/node_modules/geist/dist/fonts/geist-sans/Geist-Regular.woff2"); }
+@font-face { font-family: Geist; font-weight: 600; src: url("@SRC@/wasel/web/node_modules/geist/dist/fonts/geist-sans/Geist-SemiBold.woff2"); }
+@font-face { font-family: Geist; font-weight: 700; src: url("@SRC@/wasel/web/node_modules/geist/dist/fonts/geist-sans/Geist-Bold.woff2"); }
+:root { --font-geist-sans: Geist; }
+
+:root { color-scheme: normal; }
+body { background: transparent !important; }
