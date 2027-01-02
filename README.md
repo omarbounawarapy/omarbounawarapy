@@ -97,7 +97,7 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 ## Code I snuck into other people's repos
 
 <!-- card merged -->
-<p><a href="https://github.com/scrapy/scrapyd/pull/579"><picture><source media="(max-width: 600px)" srcset="assets/projects/cards/merged-phone.webp" /><img src="assets/projects/cards/merged.webp" width="100%" align="top" alt="Four merged pull requests (open source). The maintainers read it and merged it anyway. Scrapy: docs for running scrapyd as a Linux service, so you don&#x27;t have to guess your way through systemd. Crawl4AI: fixed proxy passwords with special characters, for people who outgrew password123. Terrier: dug lost TREC indexing settings out of the Internet Archive. Archaeology, with .properties files. StormCrawler: made bücher.de and its punycode twin count as one website." /></picture></a><a href="https://github.com/scrapy/scrapyd/pull/579"><picture><source media="(max-width: 600px)" srcset="assets/projects/cards/merged-link-1-phone.png" /><img src="assets/projects/cards/merged-link-1.png" width="25%" align="top" alt="scrapyd #579" /></picture></a><a href="https://github.com/unclecode/crawl4ai/pull/2327"><picture><source media="(max-width: 600px)" srcset="assets/projects/cards/merged-link-2-phone.png" /><img src="assets/projects/cards/merged-link-2.png" width="25%" align="top" alt="crawl4ai #2327" /></picture></a><a href="https://github.com/terrier-org/terrier-core/pull/271"><picture><source media="(max-width: 600px)" srcset="assets/projects/cards/merged-link-3-phone.png" /><img src="assets/projects/cards/merged-link-3.png" width="25%" align="top" alt="terrier-core #271" /></picture></a><a href="https://github.com/apache/stormcrawler/pull/2244"><picture><source media="(max-width: 600px)" srcset="assets/projects/cards/merged-link-4-phone.png" /><img src="assets/projects/cards/merged-link-4.png" width="25%" align="top" alt="stormcrawler #2244" /></picture></a></p>
+<p><a href="https://github.com/scrapy/scrapyd/pull/579"><picture><source media="(max-width: 600px)" srcset="assets/projects/cards/merged-phone.webp" /><img src="assets/projects/cards/merged.webp" width="100%" align="top" alt="Four merged pull requests (open source). The maintainers read it and merged it anyway. Scrapy: docs for running scrapyd as a Linux service, so you don&#x27;t have to guess your way through systemd. Crawl4AI: fixed proxy passwords with special characters, for people who outgrew password123. Terrier: dug lost TREC indexing settings out of the Internet Archive. Archaeology, with .properties files. StormCrawler: made bücher.de and its punycode twin count as one website. They put me on their Wall of Fame." /></picture></a><a href="https://github.com/scrapy/scrapyd/pull/579"><picture><source media="(max-width: 600px)" srcset="assets/projects/cards/merged-link-1-phone.png" /><img src="assets/projects/cards/merged-link-1.png" width="25%" align="top" alt="scrapyd #579" /></picture></a><a href="https://github.com/unclecode/crawl4ai/pull/2327"><picture><source media="(max-width: 600px)" srcset="assets/projects/cards/merged-link-2-phone.png" /><img src="assets/projects/cards/merged-link-2.png" width="25%" align="top" alt="crawl4ai #2327" /></picture></a><a href="https://github.com/terrier-org/terrier-core/pull/271"><picture><source media="(max-width: 600px)" srcset="assets/projects/cards/merged-link-3-phone.png" /><img src="assets/projects/cards/merged-link-3.png" width="25%" align="top" alt="terrier-core #271" /></picture></a><a href="https://github.com/apache/stormcrawler/pull/2244"><picture><source media="(max-width: 600px)" srcset="assets/projects/cards/merged-link-4-phone.png" /><img src="assets/projects/cards/merged-link-4.png" width="25%" align="top" alt="stormcrawler #2244" /></picture></a></p>
 <!-- /card -->
 
 <!-- text -->
@@ -180,7 +180,7 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
 - Scrapy: docs for running scrapyd as a Linux service, so you don't have to guess your way through systemd
 - Crawl4AI: fixed proxy passwords with special characters, for people who outgrew password123
 - Terrier: dug lost TREC indexing settings out of the Internet Archive. Archaeology, with .properties files
-- StormCrawler: made bücher.de and its punycode twin count as one website
+- StormCrawler: made bücher.de and its punycode twin count as one website. They put me on their Wall of Fame
 
 </details>
 <!-- /text -->
@@ -291,7 +291,9 @@ Yes, that's Nightcrawler in the profile picture, and yes, I build crawlers. If y
         "project": "Apache StormCrawler",
         "stars": "1,000+",
         "did": "made international domains count as one host across 7 files",
-        "url": "https://github.com/apache/stormcrawler/pull/2244"
+        "url": "https://github.com/apache/stormcrawler/pull/2244",
+        "listed_as": "contributor, on the project's Wall of Fame",
+        "listed_at": "https://stormcrawler.apache.org/team/"
       },
       {
         "project": "Terrier",

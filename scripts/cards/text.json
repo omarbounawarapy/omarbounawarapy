@@ -206,7 +206,7 @@
       "Scrapy: docs for running scrapyd as a Linux service, so you don't have to guess your way through systemd",
       "Crawl4AI: fixed proxy passwords with special characters, for people who outgrew password123",
       "Terrier: dug lost TREC indexing settings out of the Internet Archive. Archaeology, with .properties files",
-      "StormCrawler: made bücher.de and its punycode twin count as one website"
+      "StormCrawler: made bücher.de and its punycode twin count as one website. They put me on their Wall of Fame"
     ],
     "icon": "git-merge",
     "links": [
